@@ -87,7 +87,7 @@ craft-providers==2.0.4
     #   snapcraft (setup.py)
 craft-store==3.0.2
     # via snapcraft (setup.py)
-cryptography==43.0.3
+cryptography==44.0.1
     # via
     #   pylxd
     #   secretstorage
@@ -128,7 +128,7 @@ gitpython==3.1.43
     # via canonical-sphinx-extensions
 gnupg==2.3.1
     # via snapcraft (setup.py)
-h11==0.14.0
+h11==0.16.0
     # via uvicorn
 html5lib==1.1
     # via
@@ -243,7 +243,7 @@ polib==1.2.0
     # via sphinx-lint
 progressbar==2.5
     # via snapcraft (setup.py)
-protobuf==5.28.3
+protobuf==5.29.5
     # via macaroonbakery
 psutil==6.1.0
     # via gnupg
@@ -322,7 +322,7 @@ raven==6.10.0
     # via snapcraft (setup.py)
 regex==2024.11.6
     # via sphinx-lint
-requests==2.32.3
+requests==2.32.4
     # via
     #   apeye
     #   cachecontrol
@@ -442,7 +442,7 @@ sphinxcontrib-serializinghtml==2.0.0
     # via sphinx
 sphinxext-opengraph==0.9.1
     # via canonical-sphinx
-starlette==0.41.2
+starlette==0.49.1
     # via sphinx-autobuild
 tabulate==0.9.0
     # via
@@ -463,7 +463,7 @@ typing-extensions==4.12.2
     #   sphinx-toolbox
 uc-micro-py==1.0.3
     # via linkify-it-py
-urllib3==2.2.3
+urllib3==2.5.0
     # via
     #   requests
     #   requests-unixsocket2

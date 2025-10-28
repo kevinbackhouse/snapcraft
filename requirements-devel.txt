@@ -73,7 +73,7 @@ craft-providers==2.0.4
     #   snapcraft (setup.py)
 craft-store==3.0.2
     # via snapcraft (setup.py)
-cryptography==43.0.3
+cryptography==44.0.1
     # via
     #   pylxd
     #   secretstorage
@@ -219,7 +219,7 @@ pluggy==1.5.0
     #   tox
 progressbar==2.5
     # via snapcraft (setup.py)
-protobuf==5.28.3
+protobuf==5.29.5
     # via macaroonbakery
 psutil==6.1.0
     # via gnupg
@@ -326,7 +326,7 @@ pyyaml==6.0.2
     #   yamllint
 raven==6.10.0
     # via snapcraft (setup.py)
-requests==2.32.3
+requests==2.32.4
     # via
     #   craft-application
     #   craft-parts
@@ -401,7 +401,7 @@ typing-extensions==4.12.2
     #   pydantic
     #   pydantic-core
     #   snapcraft (setup.py)
-urllib3==2.2.3
+urllib3==2.5.0
     # via
     #   requests
     #   requests-unixsocket2
@@ -428,4 +428,4 @@ zope-interface==7.1.1
 # pip
 # setuptools
 python-apt @ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/python-apt/2.4.0ubuntu1/python-apt_2.4.0ubuntu1.tar.xz ; sys.platform == "linux"
-pyinstaller==5.13.1 ; sys.platform == "win32"
+pyinstaller==6.0.0 ; sys.platform == "win32"
