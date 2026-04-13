@@ -12,7 +12,7 @@ astroid==3.3.5
     # via pylint
 attrs==24.2.0
     # via snapcraft (setup.py)
-black==24.10.0
+black==26.3.1
     # via snapcraft (setup.py)
 boolean-py==4.0
     # via license-expression
@@ -73,7 +73,7 @@ craft-providers==2.0.4
     #   snapcraft (setup.py)
 craft-store==3.0.2
     # via snapcraft (setup.py)
-cryptography==43.0.3
+cryptography==46.0.7
     # via
     #   pylxd
     #   secretstorage
@@ -90,7 +90,7 @@ docutils==0.19
     # via
     #   catkin-pkg
     #   snapcraft (setup.py)
-filelock==3.16.1
+filelock==3.20.3
     # via
     #   tox
     #   virtualenv
@@ -219,7 +219,7 @@ pluggy==1.5.0
     #   tox
 progressbar==2.5
     # via snapcraft (setup.py)
-protobuf==5.28.3
+protobuf==5.29.6
     # via macaroonbakery
 psutil==6.1.0
     # via gnupg
@@ -284,7 +284,7 @@ pyramid==2.0.2
     # via snapcraft (setup.py)
 pyrfc3339==1.1
     # via macaroonbakery
-pytest==8.3.3
+pytest==9.0.3
     # via
     #   pytest-check
     #   pytest-cov
@@ -326,7 +326,7 @@ pyyaml==6.0.2
     #   yamllint
 raven==6.10.0
     # via snapcraft (setup.py)
-requests==2.32.3
+requests==2.33.0
     # via
     #   craft-application
     #   craft-parts
@@ -401,7 +401,7 @@ typing-extensions==4.12.2
     #   pydantic
     #   pydantic-core
     #   snapcraft (setup.py)
-urllib3==2.2.3
+urllib3==2.6.3
     # via
     #   requests
     #   requests-unixsocket2
@@ -409,7 +409,7 @@ validators==0.34.0
     # via snapcraft (setup.py)
 venusian==3.1.0
     # via pyramid
-virtualenv==20.27.1
+virtualenv==20.36.1
     # via tox
 wadllib==2.0.0
     # via lazr-restfulclient
@@ -428,4 +428,4 @@ zope-interface==7.1.1
 # pip
 # setuptools
 python-apt @ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/python-apt/2.4.0ubuntu1/python-apt_2.4.0ubuntu1.tar.xz ; sys.platform == "linux"
-pyinstaller==5.13.1 ; sys.platform == "win32"
+pyinstaller==6.0.0 ; sys.platform == "win32"
